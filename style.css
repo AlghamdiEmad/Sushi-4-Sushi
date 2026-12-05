@@ -1,0 +1,193 @@
+@font-face {
+    font-family: PlayfairDisplay;
+    src: url("/Fonts/PlayfairDisplay-VariableFont_wght.ttf");
+}
+@font-face {
+    font-family: AlanSans;
+    src: url("/Fonts/AlanSans-VariableFont_wght.ttf");
+}
+::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+}
+::-webkit-scrollbar-track {
+    background: var(--HOVER);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--Buttons);
+    border-radius: 999px;
+}
+::selection{
+    color: var(--background);
+    background-color: var(--Font-Color);
+}
+:root{
+    --Font-Color: #211914;
+    --background: #F3E5DC;
+    --HOVER: #EFA3A8;
+    --Buttons: #C96F7C;
+}
+*{
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    color: var(--Font-Color);
+    font-family: PlayfairDisplay;
+}
+body{
+    background-color: var(--background);
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+header .logo img{
+    width: 50px;
+}
+header h1{
+    font-size: 35px;
+}
+header nav a{
+    text-decoration: none;
+    font-weight: 700;
+    margin: 0 8px;
+    transition: ease .25s;
+    font-family: PlayfairDisplay;
+}
+header nav a:hover{
+    color: var(--HOVER);
+}
+.phrases{
+    margin-top: 45px;
+}
+.phrases h1{
+    font-size: 45px;
+    direction: rtl;
+    text-align: center;
+    font-family: AlanSans;
+    color: var(--Font-Color);
+}
+.banners{
+    display: flex;
+    margin-top: 40px;
+}
+.banners .banner{
+    width: 98%;
+    margin: auto;
+    border-radius: 14px;
+    box-shadow: 6px 6px 8px #211914;
+}
+.buttons{
+    margin: 55px;
+    display: flex;
+}
+.buttons .order{
+    color: var(--Font-Color);
+    text-decoration: none;
+    margin: auto;
+    background-color: var(--Buttons);
+    padding: 5px 15px;
+    border-radius: 16px;
+    color: var(--background);
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: ease .25s;
+    box-shadow: 8px 8px 8px #211914;
+}
+.buttons .order:hover{
+    color: var(--Font-Color);
+    background-color: var(--background);
+    border: 2px solid var(--Font-Color);
+    box-shadow: 11px 11px 10px #211914;
+}
+.main-menu h1{
+    text-align: center;
+    font-family: PlayfairDisplay;
+    color: var(--Font-Color);
+    letter-spacing: 1px;
+}
+.main-menu .cards{
+    margin: 14px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+.main-menu .cards .card{
+    background-color: var(--Buttons);
+    padding: 10px;
+    width: 45%;
+    border-radius: 15px;
+    box-shadow: 9px 9px 10px var(--Font-Color);
+    transition: ease .3s;
+}
+.main-menu .cards .card:hover{
+    box-shadow: 11px 11px 6px var(--Font-Color);
+    transform: scale(1.03);
+}
+.main-menu .cards .card img{
+    width: 100%;
+    border-radius: 14px;
+    border: 2px solid var(--Font-Color);
+    padding: 1px;
+}
+.main-menu .cards .card .flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.main-menu .cards .card .flex h2{
+    color: var(--background);
+    font-family: AlanSans;
+}
+.main-menu .cards .card .flex p.MoreOrder{
+    background-color: var(--background);
+    font-weight: 700;
+    border-radius: 20px;
+    color: var(--HOVER);
+    padding: 3px 13px;
+}
+.main-menu .cards .card hr{
+    border-style: none;
+    height: 2px;
+    background-color: var(--HOVER);
+    border-radius: 20px;
+}
+.main-menu .cards .card p{
+    padding: 20px 20px;
+    direction: rtl;
+    font-weight: 600;
+    word-spacing: 2px;
+    font-family: AlanSans;
+}
+.main-menu .cards .card .price{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    direction: rtl;
+    margin: 10px;
+}
+.main-menu .cards .card .price h2{
+    font-family: AlanSans;
+    font-size: 20px;
+    color: var(--Font-Color);
+}
+
+@media (max-width: 430px) {
+    .main-menu .cards{
+        display: inline;
+    }
+    .main-menu .cards .card{
+        margin: auto;
+        margin-top: 20px;
+        width: 95%;
+    }
+}
+@media (max-width: 640px) {
+    header h1.title{
+        display: none;
+    }
+}
