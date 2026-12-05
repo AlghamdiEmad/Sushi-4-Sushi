@@ -185,4 +185,8 @@ header nav a:hover{
     header h1.title{
         display: none;
     }
+    .main-menu .cards .card:hover{
+        box-shadow: 10px 10px 10px var(--Font-Color);
+        transform: scale(1.0);
+    }
 }
