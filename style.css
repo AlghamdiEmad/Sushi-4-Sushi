@@ -1,11 +1,6 @@
-@font-face {
-    font-family: PlayfairDisplay;
-    src: url("/Fonts/PlayfairDisplay-VariableFont_wght.ttf");
-}
-@font-face {
-    font-family: AlanSans;
-    src: url("/Fonts/AlanSans-VariableFont_wght.ttf");
-}
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
 ::-webkit-scrollbar {
     width: 3px;
     height: 3px;
@@ -33,7 +28,7 @@
     scroll-behavior: smooth;
     box-sizing: border-box;
     color: var(--Font-Color);
-    font-family: PlayfairDisplay;
+    font-family: 'Playfair Display';
 }
 body{
     background-color: var(--background);
@@ -56,7 +51,7 @@ header nav a{
     font-weight: 700;
     margin: 0 8px;
     transition: ease .25s;
-    font-family: PlayfairDisplay;
+    font-family: 'Playfair Display';
 }
 header nav a:hover{
     color: var(--HOVER);
@@ -68,7 +63,7 @@ header nav a:hover{
     font-size: 45px;
     direction: rtl;
     text-align: center;
-    font-family: AlanSans;
+    font-family: 'Alan Sans';
     color: var(--Font-Color);
 }
 .banners{
@@ -106,7 +101,7 @@ header nav a:hover{
 }
 .main-menu h1{
     text-align: center;
-    font-family: PlayfairDisplay;
+    font-family: 'Playfair Display';
     color: var(--Font-Color);
     letter-spacing: 1px;
 }
@@ -141,7 +136,7 @@ header nav a:hover{
 }
 .main-menu .cards .card .flex h2{
     color: var(--background);
-    font-family: AlanSans;
+    font-family: 'Alan Sans';
 }
 .main-menu .cards .card .flex p.MoreOrder{
     background-color: var(--background);
@@ -161,7 +156,7 @@ header nav a:hover{
     direction: rtl;
     font-weight: 600;
     word-spacing: 2px;
-    font-family: AlanSans;
+    font-family: 'Alan Sans';
 }
 .main-menu .cards .card .price{
     display: flex;
@@ -171,7 +166,7 @@ header nav a:hover{
     margin: 10px;
 }
 .main-menu .cards .card .price h2{
-    font-family: AlanSans;
+    font-family: 'Alan Sans';
     font-size: 20px;
     color: var(--Font-Color);
 }
