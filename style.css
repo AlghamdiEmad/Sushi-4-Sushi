@@ -879,7 +879,341 @@ header nav a:hover{
     opacity: 0.86;
     line-height: 1.5;
 }
+.order-section {
+    margin: 65px auto 60px;
+    width: 94%;
+    max-width: 1150px;
+    padding: 36px 24px;
+    border-radius: 24px;
+    background: linear-gradient(150deg, rgba(201, 111, 124, 0.16), rgba(239, 163, 168, 0.24));
+    border: 2px solid var(--Font-Color);
+    box-shadow: 10px 10px 0px var(--Font-Color);
+}
 
+.or-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.or-tag {
+    display: inline-block;
+    background-color: var(--Buttons);
+    color: var(--background);
+    font-family: 'Alan Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 5px 16px;
+    border-radius: 999px;
+    border: 1.5px solid var(--Font-Color);
+    margin-bottom: 10px;
+}
+
+.or-header h2 {
+    font-family: 'Alan Sans', sans-serif;
+    font-size: 34px;
+    margin-bottom: 6px;
+}
+
+.or-header p {
+    font-family: 'Alan Sans', sans-serif;
+    font-size: 15px;
+    opacity: 0.88;
+}
+
+.or-form {
+    background-color: var(--background);
+    border: 2px solid var(--Font-Color);
+    border-radius: 20px;
+    padding: 26px 22px;
+    box-shadow: 7px 7px 0px var(--Font-Color);
+}
+
+.or-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.or-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.or-field.or-full {
+    grid-column: 1 / -1;
+}
+
+.or-field label {
+    font-family: 'Alan Sans', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.or-field input,
+.or-field select,
+.or-field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 2px solid var(--Font-Color);
+    background-color: #fff9f5;
+    font-family: 'Alan Sans', sans-serif;
+    font-size: 15px;
+    color: var(--Font-Color);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.or-field input:focus,
+.or-field select:focus,
+.or-field textarea:focus {
+    border-color: var(--Buttons);
+    box-shadow: 4px 4px 0px var(--HOVER);
+}
+
+.or-submit {
+    width: 100%;
+    cursor: pointer;
+    background-color: var(--Buttons);
+    color: var(--background);
+    font-family: 'Alan Sans', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    padding: 14px 20px;
+    border-radius: 14px;
+    border: 2px solid var(--Font-Color);
+    box-shadow: 6px 6px 0px var(--Font-Color);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.or-submit:hover {
+    background-color: var(--HOVER);
+    color: var(--Font-Color);
+    transform: translate(-2px, -2px);
+}
+.custom-select {
+    position: relative;
+    width: 100%;
+    font-family: 'Alan Sans', sans-serif;
+}
+
+.cs-trigger {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 2px solid var(--Font-Color);
+    background-color: #fff9f5;
+    color: var(--Font-Color);
+    font-family: 'Alan Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-select.open .cs-trigger,
+.cs-trigger:focus {
+    border-color: var(--Buttons);
+    box-shadow: 4px 4px 0px var(--HOVER);
+}
+
+.cs-arrow {
+    font-size: 18px;
+    color: var(--Buttons);
+    transition: transform 0.25s ease;
+}
+
+.custom-select.open .cs-arrow {
+    transform: rotate(180deg);
+}
+
+.cs-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    left: 0;
+    max-height: 270px;
+    overflow-y: auto;
+    background-color: var(--background);
+    border: 2px solid var(--Font-Color);
+    border-radius: 16px;
+    box-shadow: 7px 7px 0px var(--Font-Color);
+    padding: 8px;
+    z-index: 50;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.custom-select.open .cs-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.cs-group-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--background);
+    background-color: var(--Buttons);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin: 6px 0;
+    display: inline-block;
+}
+
+.cs-option {
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.cs-option:hover {
+    background-color: var(--HOVER);
+    transform: translateX(-3px);
+}
+
+.cs-option.selected {
+    background-color: var(--Buttons);
+    color: var(--background);
+}
+
+.cs-option small {
+    background-color: #fff9f5;
+    color: var(--Font-Color);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 12px;
+    border: 1px solid var(--Font-Color);
+}
+.site-footer {
+    margin: 70px auto 24px;
+    width: 94%;
+    max-width: 1150px;
+    padding: 32px 24px 20px;
+    border-radius: 24px;
+    background-color: var(--Font-Color);
+    color: var(--background);
+    border: 2px solid var(--Font-Color);
+    box-shadow: 10px 10px 0px var(--Buttons);
+}
+
+.site-footer h3,
+.site-footer h4,
+.site-footer p,
+.site-footer a,
+.site-footer span {
+    font-family: 'Alan Sans', sans-serif;
+    color: var(--background);
+}
+
+.ft-top {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.3fr;
+    gap: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1.5px solid rgba(243, 229, 220, 0.2);
+}
+
+.ft-brand h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--HOVER);
+    margin-bottom: 8px;
+}
+
+.ft-brand p {
+    font-size: 14px;
+    line-height: 1.7;
+    opacity: 0.88;
+}
+
+.ft-links h4,
+.ft-dev h4 {
+    font-size: 18px;
+    color: var(--HOVER);
+    margin-bottom: 12px;
+}
+
+.ft-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ft-links a {
+    text-decoration: none;
+    font-size: 15px;
+    width: fit-content;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.ft-links a:hover {
+    color: var(--HOVER);
+    transform: translateX(-4px);
+}
+
+.ft-dev p {
+    font-size: 14px;
+    line-height: 1.65;
+    opacity: 0.88;
+    margin-bottom: 14px;
+}
+
+.ft-dev-link {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--Buttons);
+    color: var(--background);
+    font-weight: 700;
+    font-size: 15px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1.5px solid var(--HOVER);
+    box-shadow: 4px 4px 0px var(--HOVER);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.ft-dev-link:hover {
+    background-color: var(--HOVER);
+    color: var(--Font-Color);
+    transform: translate(-2px, -2px);
+}
+
+.ft-bottom {
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+@media (max-width: 850px) {
+    .ft-top {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 720px) {
+    .or-grid {
+        grid-template-columns: 1fr;
+    }
+}
 @media (max-width: 850px) {
     .st-pillars {
         grid-template-columns: 1fr;
