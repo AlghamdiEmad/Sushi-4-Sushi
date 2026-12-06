@@ -1384,7 +1384,7 @@ header nav a.nav-active{
     }
 }
 
-@media (max-width: 430px) {
+@media (max-width: 490px) {
     .main-menu .cards{
         display: inline;
     }
