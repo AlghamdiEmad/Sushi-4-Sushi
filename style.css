@@ -54,8 +54,11 @@ header nav a{
     transition: ease .25s;
     font-family: 'Playfair Display';
 }
-header nav a:hover{
-    color: var(--HOVER);
+header nav a:hover,
+header nav a.nav-active{
+    color: var(--Buttons);
+    text-decoration: underline;
+    text-underline-offset: 6px;
 }
 .phrases{
     margin-top: 45px;
@@ -391,6 +394,122 @@ header nav a:hover{
     color: var(--Font-Color);
     transform: translate(-2px, -2px);
 }
+
+/* صندوق مكتشف الذوق التفاعلي */
+.tm-box {
+    margin-top: 28px;
+    background-color: var(--background);
+    border: 2px solid var(--Font-Color);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 6px 6px 0px var(--Font-Color);
+}
+
+.tm-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.tm-badge {
+    background-color: var(--Buttons);
+    color: var(--background);
+    font-family: 'Alan Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1.5px solid var(--Font-Color);
+}
+
+.tm-head h3 {
+    font-family: 'Alan Sans', sans-serif;
+    font-size: 20px;
+}
+
+.tm-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.tm-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tm-group span {
+    font-family: 'Alan Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    min-width: 56px;
+}
+
+.tm-btn {
+    cursor: pointer;
+    background-color: #fff9f5;
+    color: var(--Font-Color);
+    font-family: 'Alan Sans', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 7px 14px;
+    border-radius: 12px;
+    border: 1.5px solid var(--Font-Color);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.tm-btn:hover {
+    background-color: var(--Light-HOVER);
+    transform: translateY(-1px);
+}
+
+.tm-btn.active {
+    background-color: var(--Buttons);
+    color: var(--background);
+    font-weight: 700;
+}
+
+.tm-result {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    border-top: 1.5px dashed rgba(33, 25, 20, 0.25);
+}
+
+.tm-result p,
+.tm-result strong {
+    font-family: 'Alan Sans', sans-serif;
+    font-size: 15px;
+}
+
+.tm-apply {
+    cursor: pointer;
+    background-color: var(--HOVER);
+    color: var(--Font-Color);
+    font-family: 'Alan Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 9px 18px;
+    border-radius: 12px;
+    border: 2px solid var(--Font-Color);
+    box-shadow: 4px 4px 0px var(--Font-Color);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.tm-apply:hover {
+    background-color: var(--Buttons);
+    color: var(--background);
+    transform: translate(-2px, -2px);
+}
+
 .extras-section {
     margin: 65px auto 50px;
     width: 94%;
@@ -1190,6 +1309,7 @@ header nav a:hover{
 .ft-dev-link:hover {
     background-color: var(--HOVER);
     color: var(--Font-Color);
+    border: 2px solid var(--Font-Color);
     transform: translate(-2px, -2px);
 }
 
