@@ -117,7 +117,7 @@ header nav a:hover{
     padding: 10px;
     width: 45%;
     border-radius: 15px;
-    box-shadow: 9px 9px 2px var(--HOVER);
+    box-shadow: 5px 9px 3px var(--Font-Color);
     transition: ease .3s;
     position: relative;
     display: flex;
@@ -274,8 +274,8 @@ header nav a:hover{
     position: absolute;
     width: 170%;
     height: 170%;
-    background: conic-gradient(from 0deg, var(--Buttons), var(--HOVER), var(--Font-Color), var(--Buttons));
-    animation: bs-spin 4s linear infinite;
+    background: conic-gradient(from 0deg, var(--Buttons), var(--HOVER), var(--background), var(--Buttons));
+    animation: bs-spin 25s linear infinite;
 }
 
 @keyframes bs-spin {
@@ -312,8 +312,8 @@ header nav a:hover{
     position: absolute;
     top: 12px;
     right: 12px;
-    background-color: var(--Font-Color);
-    color: var(--background);
+    background-color: var(--background);
+    color: var(--Buttons);
     font-family: 'Alan Sans', sans-serif;
     font-size: 13px;
     font-weight: 700;
@@ -359,6 +359,7 @@ header nav a:hover{
     background-color: rgba(201, 111, 124, 0.14);
     font-family: 'Alan Sans', sans-serif;
     font-size: 16px;
+    box-shadow: 0 0 3px var(--Font-Color);
 }
 
 .bs-price-row span,
