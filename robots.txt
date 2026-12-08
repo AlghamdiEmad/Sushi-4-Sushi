@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alghamdiemad.github.io/Sushi-4-Sushi/sitemap.xml
