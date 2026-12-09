@@ -85,14 +85,15 @@ header nav a:hover{
     margin-top: 26px;
 }
 .banners .banner{
-    width: 100%;
+    width: calc(100% - 24px);
+    max-width: 100%;
     margin: auto;
     border-radius: 16px;
     border: 2px solid var(--Font-Color);
     box-shadow: 7px 7px 0px var(--Font-Color);
 }
 .buttons{
-    margin: 28px 0 4px;
+    margin: 36px 0 18px;
     display: flex;
 }
 .buttons .order{
