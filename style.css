@@ -54,34 +54,45 @@ header nav a{
     transition: ease .25s;
     font-family: 'Playfair Display';
 }
-header nav a:hover,
-header nav a.nav-active{
-    color: var(--Buttons);
-    text-decoration: underline;
-    text-underline-offset: 6px;
+header nav a:hover{
+    color: var(--HOVER);
+}
+
+/* تنسيق البداية المدمجة: .hero-intro + .phrases + .banners + .buttons */
+.hero-intro{
+    margin: 32px auto 50px;
+    width: 94%;
+    max-width: 1150px;
+    padding: 34px 24px;
+    border-radius: 24px;
+    background: linear-gradient(150deg, rgba(201, 111, 124, 0.14), rgba(239, 163, 168, 0.24));
+    border: 2px solid var(--Font-Color);
+    box-shadow: 10px 10px 0px var(--Font-Color);
 }
 .phrases{
-    margin-top: 45px;
+    margin-top: 0;
 }
 .phrases h1{
-    font-size: 45px;
+    font-size: 42px;
     direction: rtl;
     text-align: center;
     font-family: 'Alan Sans';
     color: var(--Font-Color);
+    line-height: 1.35;
 }
 .banners{
     display: flex;
-    margin-top: 40px;
+    margin-top: 26px;
 }
 .banners .banner{
-    width: 98%;
+    width: 100%;
     margin: auto;
-    border-radius: 14px;
-    box-shadow: 6px 6px 8px #211914;
+    border-radius: 16px;
+    border: 2px solid var(--Font-Color);
+    box-shadow: 7px 7px 0px var(--Font-Color);
 }
 .buttons{
-    margin: 55px;
+    margin: 28px 0 4px;
     display: flex;
 }
 .buttons .order{
@@ -89,20 +100,25 @@ header nav a.nav-active{
     text-decoration: none;
     margin: auto;
     background-color: var(--Buttons);
-    padding: 5px 15px;
+    padding: 11px 28px;
     border-radius: 16px;
     color: var(--background);
+    font-family: 'Alan Sans';
+    font-size: 18px;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
+    border: 2px solid var(--Font-Color);
     transition: ease .25s;
-    box-shadow: 8px 8px 8px #211914;
+    box-shadow: 6px 6px 0px var(--Font-Color);
 }
 .buttons .order:hover{
     color: var(--Font-Color);
     background-color: var(--background);
     border: 2px solid var(--Font-Color);
-    box-shadow: 11px 11px 10px #211914;
+    box-shadow: 8px 8px 0px var(--Buttons);
+    transform: translate(-2px, -2px);
 }
+
 .main-menu h1{
     text-align: center;
     font-family: 'Playfair Display';
@@ -394,122 +410,6 @@ header nav a.nav-active{
     color: var(--Font-Color);
     transform: translate(-2px, -2px);
 }
-
-/* صندوق مكتشف الذوق التفاعلي */
-.tm-box {
-    margin-top: 28px;
-    background-color: var(--background);
-    border: 2px solid var(--Font-Color);
-    border-radius: 20px;
-    padding: 20px;
-    box-shadow: 6px 6px 0px var(--Font-Color);
-}
-
-.tm-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 16px;
-}
-
-.tm-badge {
-    background-color: var(--Buttons);
-    color: var(--background);
-    font-family: 'Alan Sans', sans-serif;
-    font-size: 12px;
-    font-weight: 700;
-    padding: 4px 12px;
-    border-radius: 999px;
-    border: 1.5px solid var(--Font-Color);
-}
-
-.tm-head h3 {
-    font-family: 'Alan Sans', sans-serif;
-    font-size: 20px;
-}
-
-.tm-controls {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 16px;
-}
-
-.tm-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.tm-group span {
-    font-family: 'Alan Sans', sans-serif;
-    font-weight: 700;
-    font-size: 14px;
-    min-width: 56px;
-}
-
-.tm-btn {
-    cursor: pointer;
-    background-color: #fff9f5;
-    color: var(--Font-Color);
-    font-family: 'Alan Sans', sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    padding: 7px 14px;
-    border-radius: 12px;
-    border: 1.5px solid var(--Font-Color);
-    transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.tm-btn:hover {
-    background-color: var(--Light-HOVER);
-    transform: translateY(-1px);
-}
-
-.tm-btn.active {
-    background-color: var(--Buttons);
-    color: var(--background);
-    font-weight: 700;
-}
-
-.tm-result {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 14px;
-    flex-wrap: wrap;
-    padding-top: 14px;
-    border-top: 1.5px dashed rgba(33, 25, 20, 0.25);
-}
-
-.tm-result p,
-.tm-result strong {
-    font-family: 'Alan Sans', sans-serif;
-    font-size: 15px;
-}
-
-.tm-apply {
-    cursor: pointer;
-    background-color: var(--HOVER);
-    color: var(--Font-Color);
-    font-family: 'Alan Sans', sans-serif;
-    font-weight: 700;
-    font-size: 14px;
-    padding: 9px 18px;
-    border-radius: 12px;
-    border: 2px solid var(--Font-Color);
-    box-shadow: 4px 4px 0px var(--Font-Color);
-    transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.tm-apply:hover {
-    background-color: var(--Buttons);
-    color: var(--background);
-    transform: translate(-2px, -2px);
-}
-
 .extras-section {
     margin: 65px auto 50px;
     width: 94%;
@@ -1344,6 +1244,12 @@ header nav a.nav-active{
     }
 }
 @media (max-width: 640px) {
+    .hero-intro {
+        padding: 22px 14px;
+    }
+    .phrases h1 {
+        font-size: 28px;
+    }
     .faq-section {
         padding: 24px 14px;
     }
@@ -1384,7 +1290,7 @@ header nav a.nav-active{
     }
 }
 
-@media (max-width: 490px) {
+@media (max-width: 430px) {
     .main-menu .cards{
         display: inline;
     }
