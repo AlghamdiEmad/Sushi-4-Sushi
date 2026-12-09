@@ -85,7 +85,7 @@ header nav a:hover{
     margin-top: 26px;
 }
 .banners .banner{
-    width: calc(100% - 19px);
+    width: calc(100% - 32px);
     max-width: 100%;
     margin: auto;
     border-radius: 16px;
